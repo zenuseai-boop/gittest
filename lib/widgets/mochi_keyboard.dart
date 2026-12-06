@@ -216,13 +216,13 @@ class _MochiKeyboardState extends State<MochiKeyboard> {
           GestureDetector(
             onTap: () => setState(() => _layer =
                 _layer == _Layer.emoji ? _Layer.letters : _Layer.emoji),
-            child: GlassBox(
+            child: const GlassBox(
               radius: 14,
               width: 46,
               height: 34,
               opacity: 0.4,
               glow: false,
-              child: const Icon(Icons.apps_rounded, size: 24, color: _ink),
+              child: Icon(Icons.apps_rounded, size: 24, color: _ink),
             ),
           ),
           icon(Icons.sticky_note_2_outlined,
@@ -273,7 +273,7 @@ class _MochiKeyboardState extends State<MochiKeyboard> {
 
   Widget _gapW() => const SizedBox(width: _gap);
 
-  Widget _letterRow(String chars, double u, {double side = 0}) {
+  Widget _letterRow(String chars, double u) {
     return Row(
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
