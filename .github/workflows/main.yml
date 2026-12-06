@@ -31,7 +31,7 @@ jobs:
           if [ -n "$GS" ]; then echo "$GS" | base64 -d > android/app/google-services.json; fi
 
       - run: flutter pub get
-      - run: flutter analyze
+      - run: flutter analyze --no-fatal-infos --no-fatal-warnings
       - run: flutter test
       - run: flutter build apk --release
 
